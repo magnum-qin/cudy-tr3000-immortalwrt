@@ -1,3 +1,5 @@
 #!/bin/bash
 # Description: OpenWrt DIY script part 1 (Before Update feeds)
-# ImmortalWrt has native support for most packages. Keep feeds clean to prevent index errors.
+
+# Add Nikki (Mihomo transparent proxy) official feed
+echo 'src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main' >> feeds.conf.default
